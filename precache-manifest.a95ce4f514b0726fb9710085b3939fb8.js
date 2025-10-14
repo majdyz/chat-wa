@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "b911e405d0e26af39a8df42e66b27226",
+    "revision": "3aade89d7ac75d4a7604bbe6952bc586",
     "url": "/chat-wa/index.html"
   },
   {
