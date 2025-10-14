@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "0e57b5be629cac299c83cc620ab68656",
+    "revision": "c3872e7930057699269912ea3d4d982c",
     "url": "/chat-wa/index.html"
   },
   {
@@ -8,7 +8,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/chat-wa/static/css/4.e00b8cc9.chunk.css"
   },
   {
-    "revision": "9bacca32ebec7a69ba7f",
+    "revision": "f22ad846ae0324c4dde3",
     "url": "/chat-wa/static/css/main.09f24909.chunk.css"
   },
   {
@@ -252,8 +252,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/chat-wa/static/js/9.eafe6dee.chunk.js"
   },
   {
-    "revision": "9bacca32ebec7a69ba7f",
-    "url": "/chat-wa/static/js/main.e0fd9611.chunk.js"
+    "revision": "f22ad846ae0324c4dde3",
+    "url": "/chat-wa/static/js/main.bef1dd7d.chunk.js"
   },
   {
     "revision": "32ffe3aefe86038df7dd",
