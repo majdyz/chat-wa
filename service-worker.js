@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/chat-wa/precache-manifest.38c4f0cdc3d27addca6ed612d0880b9e.js"
+  "/chat-wa/precache-manifest.c0cd75ba399a28f32453dc3c67a67b4f.js"
 );
 
 self.addEventListener('message', (event) => {
