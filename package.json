@@ -2,6 +2,7 @@
   "name": "chatwa",
   "version": "0.0.1",
   "private": true,
+  "homepage": "https://majdyz.github.io/chat-wa",
   "dependencies": {
     "@capacitor/core": "2.4.0",
     "@ionic/react": "^5.0.7",
@@ -27,7 +28,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": "react-app"
@@ -45,7 +48,8 @@
     ]
   },
   "devDependencies": {
-    "@capacitor/cli": "2.4.0"
+    "@capacitor/cli": "2.4.0",
+    "gh-pages": "^6.1.1"
   },
   "description": "An Ionic project"
 }
