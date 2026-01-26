@@ -32,7 +32,7 @@ const App: React.FC = () => {
 
   return (
     <IonApp>
-      <IonReactRouter>
+      <IonReactRouter basename={process.env.PUBLIC_URL}>
         <IonRouterOutlet>
           <Route path="/" component={Home} exact={true} />
         </IonRouterOutlet>
