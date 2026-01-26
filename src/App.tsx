@@ -24,10 +24,23 @@ import '@ionic/react/css/display.css'
 import './theme/variables.css'
 
 const App: React.FC = () => {
-  if (localStorage.getItem('theme') === 'dark') {
+  const isDark = localStorage.getItem('theme') === 'dark'
+
+  if (isDark) {
     document.body.classList.add('dark')
   } else {
     document.body.classList.remove('dark')
+  }
+
+  // Set initial iOS status bar color
+  const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+  const metaAppleStatusBar = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
+  if (isDark) {
+    if (metaThemeColor) metaThemeColor.setAttribute('content', '#000000')
+    if (metaAppleStatusBar) metaAppleStatusBar.setAttribute('content', 'black-translucent')
+  } else {
+    if (metaThemeColor) metaThemeColor.setAttribute('content', '#ffffff')
+    if (metaAppleStatusBar) metaAppleStatusBar.setAttribute('content', 'default')
   }
 
   return (

@@ -16,6 +16,17 @@ const Home: React.FC = () => {
     setIsDarkMode(checked)
     checked ? localStorage.setItem('theme', 'dark') : localStorage.removeItem('theme')
     checked ? document.body.classList.add('dark') : document.body.classList.remove('dark')
+
+    // Update iOS status bar color
+    const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+    const metaAppleStatusBar = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]')
+    if (checked) {
+      if (metaThemeColor) metaThemeColor.setAttribute('content', '#000000')
+      if (metaAppleStatusBar) metaAppleStatusBar.setAttribute('content', 'black-translucent')
+    } else {
+      if (metaThemeColor) metaThemeColor.setAttribute('content', '#ffffff')
+      if (metaAppleStatusBar) metaAppleStatusBar.setAttribute('content', 'default')
+    }
   }
 
   const onPhoneChange = (e: CustomEvent<InputChangeEventDetail>) => {
